@@ -6,8 +6,8 @@ version = 1
 [[package]]
 name = "cc-switch-bin"
 source = "aur"
-version = "4.0.44-1"
-commit = "8501f9a520efdda714576be85e7d3d16f33aed04"
+version = "4.0.45-1"
+commit = "9b990f24b5dd6e4be599cc826bf8396c03a164b2"
 
 [[package]]
 name = "esp-idf"
@@ -18,8 +18,8 @@ commit = "45d67e48358a01517b230ba16073157e3e1f9e2e"
 [[package]]
 name = "hmcl-bin"
 source = "aur"
-version = "3.17.2-1"
-commit = "35d0db53c25892c34feeb0471771412be83f03ae"
+version = "3.17.3-1"
+commit = "bc8b55727d466ed39da747fac526a620d0f8c91c"
 
 [[package]]
 name = "localsend-bin"
@@ -43,14 +43,14 @@ commit = "06e7784210a023512cd304069faa96377bd31f59"
 name = "wivrn-dashboard"
 pkgbase = "wivrn-server"
 source = "aur"
-version = "26.9-1"
-commit = "89e2dc3b9ded1d2c5c0c408e7c43e5307ef3d01a"
+version = "26.11-1"
+commit = "e9ee13a8235a71be63602c6fdb6b596a970ed982"
 
 [[package]]
 name = "wivrn-server"
 source = "aur"
-version = "26.9-1"
-commit = "89e2dc3b9ded1d2c5c0c408e7c43e5307ef3d01a"
+version = "26.11-1"
+commit = "e9ee13a8235a71be63602c6fdb6b596a970ed982"
 
 [[package]]
 name = "xrizer"
