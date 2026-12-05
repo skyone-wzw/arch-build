@@ -6,8 +6,8 @@ version = 1
 [[package]]
 name = "cc-switch-bin"
 source = "aur"
-version = "4.0.45-1"
-commit = "9b990f24b5dd6e4be599cc826bf8396c03a164b2"
+version = "4.0.47-1"
+commit = "e67bc10a8e7ca62d2a98a0d5f5d34dad87c92735"
 
 [[package]]
 name = "esp-idf"
@@ -24,20 +24,20 @@ commit = "bc8b55727d466ed39da747fac526a620d0f8c91c"
 [[package]]
 name = "localsend-bin"
 source = "aur"
-version = "1.19.0-2"
-commit = "c5a8b546e3325afdec83f9ec7f16765112d2842f"
+version = "1.19.0-3"
+commit = "f43fffaa683a92982173ef4498739e3cdd1d2b49"
 
 [[package]]
 name = "visual-studio-code-bin"
 source = "aur"
-version = "1.148.0-1"
-commit = "8eef944c1cedcdf7590bb66f91ceb3cbb4628a34"
+version = "1.149.0-1"
+commit = "2b5717afa1422578a47941624247bc625045e694"
 
 [[package]]
 name = "wayvr-bin"
 source = "aur"
-version = "26.8.0-1"
-commit = "06e7784210a023512cd304069faa96377bd31f59"
+version = "26.12.0-1"
+commit = "8a6bc1cecc7072844e466c74f7adc0cda8f50413"
 
 [[package]]
 name = "wivrn-dashboard"
