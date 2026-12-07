@@ -6,8 +6,8 @@ version = 1
 [[package]]
 name = "cc-switch-bin"
 source = "aur"
-version = "4.0.47-1"
-commit = "e67bc10a8e7ca62d2a98a0d5f5d34dad87c92735"
+version = "4.0.49-1"
+commit = "8d1983bc213094e3fa29ae5bc8f8045dd898a061"
 
 [[package]]
 name = "esp-idf"
