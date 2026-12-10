@@ -4,7 +4,7 @@
 # https://persistent.oaistatic.com/codex-app-prod/linux/deb/dists/stable/main/binary-amd64/Packages
 
 pkgname=chatgpt-desktop
-pkgver=26.1201.41126
+pkgver=26.1204.51411
 pkgrel=1
 pkgdesc="Official ChatGPT desktop app with Codex"
 arch=('x86_64')
@@ -78,7 +78,7 @@ source=(
 noextract=("${_deb}")
 
 sha256sums=(
-  'd36ae731696996058332c2b03961c19e752e5c33015d425b8068c25f87695aa6'
+  'cdff488cc528d4ddcf74356d5a809ddd139e8e8d8b7f4cce3e309a439c553871'
 )
 
 package() {
