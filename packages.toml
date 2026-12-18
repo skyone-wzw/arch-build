@@ -2,6 +2,7 @@
 # Local packages are discovered automatically from local/<name>/PKGBUILD.
 [aur]
 packages = [
+    "betterbird-bin",
     "cc-switch-bin",
     "hmcl-bin",
     "localsend-bin",
