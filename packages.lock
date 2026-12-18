@@ -4,10 +4,16 @@
 version = 1
 
 [[package]]
+name = "betterbird-bin"
+source = "aur"
+version = "153.9.0esr-1"
+commit = "ff016b63451a3f5735c22a1d9c8997a4e052d58c"
+
+[[package]]
 name = "cc-switch-bin"
 source = "aur"
-version = "4.0.56-1"
-commit = "53fcc0411d5319f5329118700fd7b21e98c4a08f"
+version = "4.0.58-1"
+commit = "bb44cc170eb9089dd2baded7cbd03b31b50d2b4c"
 
 [[package]]
 name = "esp-idf"
