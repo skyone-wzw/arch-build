@@ -1,5 +1,5 @@
 pkgname=antigravity-cli
-pkgver=1.6.0_6289397793030144
+pkgver=1.6.1_5833254750781440
 pkgrel=1
 pkgdesc="Google's agentic development platform (CLI companion)"
 arch=('x86_64')
@@ -12,7 +12,7 @@ optdepends=('antigravity: to authenticate and share session state from the deskt
 options=('!strip')
 
 source=("LICENSE")
-sha512sums=('213ec4765c6d34a570a65755ab67ffb3f64888be7481e2359873aaaa828a99bda23e8b982375a560d05026b52fa12a4750e791b129b78659a35a4fc0669ca843')
+sha512sums=('30b9f46b8d3574f6b264ea4599d98ef026e32b46e0bcb1605221d8e2796968adf7ab5e5fafefde73719bca5fc3cc481fdc2716061d0463c76961533e3ebcf2c0')
 
 source=("${pkgname}-${pkgver}-x86_64.tar.gz::https://storage.googleapis.com/antigravity-public/antigravity-cli/${pkgver//_/-}/linux-x64/cli_linux_x64.tar.gz")
 
