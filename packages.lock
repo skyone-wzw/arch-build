@@ -12,8 +12,8 @@ commit = "ff016b63451a3f5735c22a1d9c8997a4e052d58c"
 [[package]]
 name = "cc-switch-bin"
 source = "aur"
-version = "4.0.58-1"
-commit = "bb44cc170eb9089dd2baded7cbd03b31b50d2b4c"
+version = "4.0.62-1"
+commit = "3c75b5419026a4c5fabd8a526186e175685f7ad6"
 
 [[package]]
 name = "esp-idf"
@@ -36,14 +36,14 @@ commit = "f86a6e2fde308378ccf0cccc16299689dc1f16cb"
 [[package]]
 name = "visual-studio-code-bin"
 source = "aur"
-version = "1.150.0-1"
-commit = "8f755ff99b550d48d96b923fa0ab1b67cf5c5796"
+version = "1.151.1-2"
+commit = "4f3dc3ef8fdf372b70b5293e1d768bab79b07e6a"
 
 [[package]]
 name = "wayvr-bin"
 source = "aur"
-version = "26.12.0-1"
-commit = "8a6bc1cecc7072844e466c74f7adc0cda8f50413"
+version = "26.12.0-2"
+commit = "b09c5a18328ee63145c99eb66527c84704be531f"
 
 [[package]]
 name = "wivrn-dashboard"
@@ -74,8 +74,8 @@ commit = "92460ad4601e68f67a8d620564866dd3bf5f85fb"
 [[package]]
 name = "yay-bin"
 source = "aur"
-version = "13.1.0-1"
-commit = "a2812a593d4017a657bbedf98761db78072b5e4c"
+version = "13.1.1-1"
+commit = "2bd1c4211dc3d130721ebdd939e1f69ca921a045"
 
 [[package]]
 name = "yubico-authenticator-bin"
