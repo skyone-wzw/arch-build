@@ -12,8 +12,8 @@ commit = "ff016b63451a3f5735c22a1d9c8997a4e052d58c"
 [[package]]
 name = "cc-switch-bin"
 source = "aur"
-version = "4.0.62-1"
-commit = "3c75b5419026a4c5fabd8a526186e175685f7ad6"
+version = "4.0.67-1"
+commit = "f2b7cbcd37d423e3a2b7e806dfc8462fc3757ae0"
 
 [[package]]
 name = "esp-idf"
